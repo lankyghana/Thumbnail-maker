@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.4.11
+Content-Type: text/html; charset=UTF-8
+Cache-Control: no-cache, private
+Date: Fri, 17 Oct 2025 01:58:42 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6IjE3QUVoc2JEbzgyU2dFT0J3UCsySHc9PSIsInZhbHVlIjoiaVJXZGgwSHZ4ZlF0R2RVNVR2Mjk2VURoNngvam1mUGdncmQ3Qmxhc3RwemI2aVV4U0twbmRJU1ZCRlhqUEtGbVdzTTFiL0dxRHc1V0dsN1lwRmJDcmNSTkR2MnBTcTVNalVMV1BmYWVuSFYzN0QvVlZqdmdZZXhuWk9vaEVQY2wiLCJtYWMiOiIwZDk5ODg1NWZjMzFkYjkyMTQzYzVjZWRjNDQ2ZTkyZjE5NDczZjUxM2VkNWM4OTdhYzIzY2QxZmQyZjY2MGUwIiwidGFnIjoiIn0%3D; expires=Fri, 17 Oct 2025 03:58:42 GMT; Max-Age=7200; path=/; domain=127.0.0.1; samesite=lax
+Set-Cookie: thumblab_session=eyJpdiI6IklhNEhUbVZEeWtVSUljaWZGcHBYc0E9PSIsInZhbHVlIjoiNW45YjdZemxIRU9nWG81SUlFOTdqOGJrcFUxY00wVDZtMWxhVCtNSzNIdHdyczhKYnZtZWliRm12bjlPTTZGcURJbjBtYmtabU5NRUk5RVRBY3RlTmVtVGlVekgyUkw3bGZQaWs4aWRhWVpoamdzZUUzeVJtQVE5ekpobUlrNHgiLCJtYWMiOiI0NzVmMWIyMGE2YTM5NDljM2Q0OTI0ZmI3NGFlYmRkYmE1Y2UwNGRkZjc3NTc2YWYxNzdmYzU3N2M1MzBhNDIyIiwidGFnIjoiIn0%3D; expires=Fri, 17 Oct 2025 03:58:42 GMT; Max-Age=7200; path=/; domain=127.0.0.1; httponly; samesite=lax
+
